@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../scripts/inoutdb.js"></script>
+    <link rel="stylesheet" href="../style/main.css">
+</head>
+<body>
+    <p>ID: <input type="text" name="id"></p>
+    <p>Name: <input type="text" name="name"></p>
+    <p>Surname: <input type="text" name="surname"></p>
+    <p>Age: <input type="text" name="age"></p>
+
+    <input type="button" value="Занести в БД" onclick="sendData()">
+
+    <br><br>
+    <input type="button" value="Вывести из БД" onclick="myAccept()">
+    <div id="acceptDiv">
+
+    </div>
+
+
+
+        <!-- <form action="http://localhost/site/php/index.php" method="post">
+        <p>
+            ID: <input type="text" name="id">
+        </p>
+        <p>
+            Name: <input type="text" name="name">
+        </p>
+        <p>
+            Surname: <input type="text" name="surname">
+        </p>
+        <p>
+            Age: <input type="text" name="age">
+        </p>
+        <input type="submit" value="Click">
+    </form> -->
+
+</body>
+</html>

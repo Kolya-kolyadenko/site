@@ -1,0 +1,8 @@
+body{
+    background-color: bisque;
+}
+#acceptDiv{
+    width: 400px;
+    min-height: 200px;
+    border: solid 2px;
+}
